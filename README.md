@@ -2,7 +2,7 @@
 
 The same game prompt ([PROMPT.md](PROMPT.md)) given to two AI coding agents.
 
-- [`claude/`](claude/index.html): built by Claude Code
-- [`codex/`](codex/index.html): built by Codex
+- [`claude/`](https://survive-60-seconds-game-claude.vercel.app/): built by Claude Code
+- [`codex/`](https://survive-60-seconds-game-codex.vercel.app/): built by Codex
 
 Each game is a single `index.html`. Open it in Chrome to play, no internet needed.
